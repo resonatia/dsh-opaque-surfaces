@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Opaque surfaces",
+    "description": "Keeps the two surfaces that carry text solid no matter how translucent the theme or wallpaper plugin is: dialogs (settings included) get the theme's solid neutral with the blur removed, and the right sidebar's tabs stay filled while the panel is expanded to fullscreen. Everything else — chat, sidebar, composer, panel frame and menus — keeps its translucency. It needs no host service and costs no background requests.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "dsh-opaque-surfaces",
+  "version": "1.1.0",
+  "description": "Keep the DeepSeek Harness surfaces that must stay readable solid: settings dialogs, and the right sidebar's tabs while the panel is expanded to fullscreen. Translucent themes and wallpaper plugins cannot bleed underlying text through them.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "opaque",
+    "fullscreen",
+    "sidebar",
+    "settings",
+    "dialog",
+    "wallpaper",
+    "theme",
+    "readability",
+    "accessibility"
+  ],
+  "license": "MIT",
+  "author": "吴桐",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/resonatia/dsh-opaque-surfaces.git"
+  },
+  "homepage": "https://github.com/resonatia/dsh-opaque-surfaces#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# dsh-opaque-surfaces — bundle patch
+#
+# 插入一个只带浏览器半边、没有宿主逻辑的插件行：它把自己那点覆盖样式注入
+# 页面，把 DSH 里必须可读的界面表面钉回实底——设置弹窗，以及右侧详情栏
+# 全屏时的标签页面板。桌面端通过 dsh.profile.bundles 加载本包。
+- insert:
+    - id: opaque-surfaces
+      name: dsh-opaque-surfaces
